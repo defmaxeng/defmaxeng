@@ -1,4 +1,4 @@
-## Max Eng · CS @ Northeastern · AI safety research
+## Max Eng · CS @ Northeastern · AI safety research · AR/CV
 
 I work on AI control: how monitors fail when the agents they
 watch can lie or collude. Previously: AR and computer vision research.
