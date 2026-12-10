@@ -3,7 +3,7 @@
 I work on AI control: how monitors fail when the agents they
 watch can lie or collude. Previously: AR and computer vision research.
 
-- 💵 BlueDot Impact Rapid Grants recipient ($3000)
+- 💵 BlueDot Impact Rapid Grants recipient for independent AI safety research ($3000)
 - 📄 2nd author, "Point It Out" (IEEE WF-PST 2026)
 - 🛡️ Director of Research Programs, Northeastern AI Safety (NUAIS)
 - 🔬 Multi-agent monitoring research (Apart Research hackathon)
